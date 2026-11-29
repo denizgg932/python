@@ -5,3 +5,9 @@ cash = int(input("Сколько ты получаешь за 1 час рабо�
 zarplata = timework * cash
 
 print(f" {name}! Ты заработал {zarplata} рублей!")
+
+
+if zarplata >= 10000:
+    print ("Отличная смена!")
+else:
+    print ("Неплохо,но можно лучше!")
