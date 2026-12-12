@@ -1,0 +1,22 @@
+heroes = {
+    "Invoker" : 0,
+}
+def add_win(hero):
+    if hero in heroes:
+        heroes[hero] += 1
+        print("Ещё одна победа! ")
+    else:
+        heroes[hero] = 1
+        print("О,ты попробовал что-то новенькое")
+while True:
+    print("1. Указать имя героя на котором победил ")
+    print("2. Показать мою статистику ")
+    print("3. Выход ")
+    choice = input("Выбери категорию! ")
+    if choice == ("1"):
+        hero = input("Введите имя героя ")
+        add_win(hero)
+    elif choice == ("2"):
+        print(heroes)
+    elif choice == ("3"):
+        break
