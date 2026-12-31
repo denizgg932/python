@@ -17,6 +17,8 @@ while True:
         hero = input("Введите имя героя ")
         add_win(hero)
     elif choice == ("2"):
-        print(heroes)
+        for hero,wins in heroes.items():
+            print(f"Герой {hero} | {wins} побед")
+
     elif choice == ("3"):
         break

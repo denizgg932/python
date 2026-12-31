@@ -33,9 +33,19 @@ while True:
     print("3. Выход ")
     choice = input("Выберите строчку ")
     if choice == ("1"):
-        category = input("Выберите категорию ")
-        amount = int(input("Укажите расход в рублях "))
-        add_expensive(category, amount)
+        categories = list(budget.keys())
+        for number, name in enumerate(categories, start=1):
+            print(f"{number}.{name}")
+        try:   
+            cat_number = int(input("Введите номер категории: "))
+            if 1 <= cat_number <= len(categories):
+                category = categories[cat_number - 1]
+                amount = int(input("Укажите расход в рублях "))
+                add_expensive(category, amount)
+            else:
+                print("Нет такой категории")
+        except ValueError:
+            print("Ошибка, нужно ввести число!")
     elif choice == ("2"):
         for category, amount in budget.items():
             print(f"{category} | {amount} руб.")

@@ -22,7 +22,7 @@ def add_win(hero):
         heroes[hero] = 1
         print("О,ты попробовал что-то новенькое")
     save_data()
-load_data
+load_data()
 while True:
     print("1. Указать имя героя на котором победил ")
     print("2. Показать мою статистику ")
